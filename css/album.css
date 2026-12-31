@@ -1,0 +1,27 @@
+#post:has(#moments) { background: #f6fcffb8; backdrop-filter: blur(16px); }
+#moments { color: #26435a; min-width: 0; }
+#moments button { background: #fff; color: #285471; border-radius: 50%; width: 40px; height: 40px; font: 22px/1 system-ui; cursor: pointer; border: 1px solid #d4e4ef; }
+#moments button:hover { background: #e1f3ff; }
+#moments button:disabled { opacity: .4; cursor: default; }
+.moment-nav { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.moment-nav span { margin-right: auto; font: 26px 'LXGW WenKai', serif; }
+.moment-track { display: flex; align-items: flex-start; overflow-x: auto; scroll-snap-type: x proximity; padding: 2px 0 18px; scrollbar-color: #6999bd66 transparent; }
+.moment-track > article { flex: 0 0 min(92%, 420px); min-width: 0; padding-right: 16px; scroll-snap-align: start; }
+.moment-track time { display: block; position: relative; font-size: 14px; letter-spacing: .04em; padding: 0 0 24px 6px; }
+.moment-track time::before, .moment-track time::after { content: ''; position: absolute; bottom: 11px; left: 0; right: -16px; height: 2px; background: #8dbbd5; }
+.moment-track time::after { left: 8px; bottom: 7px; width: 10px; height: 10px; border-radius: 50%; background: #377fa8; box-shadow: 0 0 0 4px #effaff; }
+.moment-card { background: #ffffffbd; border: 1px solid white; border-radius: 18px; box-shadow: 0 5px 14px #24517712; padding: 12px; }
+.moment-text { font: 19px/1.6 'LXGW WenKai', KaiTi, serif; white-space: pre-wrap; overflow-wrap: anywhere; margin: 2px 4px 12px; }
+.moment-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; }
+.moment-grid:has(> :last-child:nth-child(-n+4)) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+#moments .moment-grid button { width: 100%; height: auto; aspect-ratio: 1; border: none; border-radius: 9px; overflow: hidden; padding: 0; cursor: zoom-in; }
+#moments .moment-grid button:only-child { grid-column: 1/-1; aspect-ratio: auto; }
+#moments img { margin: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+#moments button:only-child img { max-height: 58vh; object-fit: contain; }
+#moments dialog { width: 96vw; max-width: none; border: none; background: transparent; padding: 0; color: white; text-align: center; }
+#moments dialog::backdrop { background: #06131fed; }
+#moments dialog img { height: 80vh; object-fit: contain; }
+#moments dialog button { position: absolute; top: 45%; left: 4px; opacity: .85; }
+#moments dialog button:first-child, #moments dialog button:last-of-type { left: auto; right: 4px; }
+#moments dialog button:first-child { top: 4px; }
+#moments dialog div { max-height: 10vh; overflow: auto; overflow-wrap: anywhere; }
